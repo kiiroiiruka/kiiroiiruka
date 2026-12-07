@@ -6,7 +6,7 @@
 - 🎮 **自作3DゲームがSNSで10.6万再生**（企画→開発→拡散までの導線を一貫設計 / BOOTHでゲーム公開し246ダウンロード記録）
 - 🎵 **DTM歴8年**（作詞・作曲・編曲・MIXまで一貫 / リファレンスから相手の描きたいものを汲み取って音にするのが好きです）
 - 📜 Python 3 エンジニア認定基礎試験 合格
-#### 📫 Links📄 **ポートフォリオ（今までの制作の詳細）** → [Notion](https://brindle-virgo-ddf.notion.site/35dc49e1133c8103a9def3abd531771d)　📄 **自己紹介スライド** → [Google スライド](https://docs.google.com/presentation/d/1MPA9UNuI8Y7gW_8CUmG4FahJjms6Md_9/view)
+#### 📫 Links📄 **ポートフォリオ（今までの制作の詳細）** → [Notion](https://brindle-virgo-ddf.notion.site/35dc49e1133c8103a9def3abd531771d)　📄 **自己紹介スライド** → [PDF](https://drive.google.com/file/d/1c-Qfr0viNSgxMBYzjKEDeVQlGOawl5kB/view?usp=drivesdk)
 ---
 ### 🛠 Tech Stack
 
